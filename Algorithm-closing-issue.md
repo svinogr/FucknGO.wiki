@@ -5,5 +5,6 @@
 
 If the implementation is accepted
 * Prepare binaries
+* Zip binaries
 * Implement the ability to raise a project in a container
 * Create release
