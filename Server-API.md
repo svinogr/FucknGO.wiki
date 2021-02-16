@@ -2,14 +2,14 @@
 ### Создайть новый сервер на заданном порту и заданой статичной директорией
 Параметры запроса:
 
-POST //api/server
-Cache-Control: no-cache
-Content-Type: application/json
+`POST //api/server`
+`Cache-Control: no-cache`
+`Content-Type: application/json`
 
-{
-  "port": "8082",
-  "static_resource": "./ui/web2"
-}
+`{`
+  `"port": "8082",`
+  `"static_resource": "./ui/web2"`
+`}`
 
 Пример ответа:
 HTTP/1.1 200 OK
